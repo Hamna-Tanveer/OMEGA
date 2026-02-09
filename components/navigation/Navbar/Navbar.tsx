@@ -56,23 +56,21 @@ const Navbar = () => {
           <div className="absolute mt-2 bg-white border border-gray-300 rounded-lg w-33.25 z-10 shadow-lg">
             {Languages.map((lang) => {
               return (
-                <>
-                  <div
-                    key={lang.name}
-                    onClick={() => setSelected(lang.name)}
-                    className="flex items-center gap-1.5 py-1.75 px-3 hover:bg-gray-100 cursor-pointer"
-                  >
-                    <Image
-                      src={lang.flag}
-                      alt={lang.name}
-                      width={20}
-                      height={20}
-                    />
-                    <span className="text-[14px] font-normal text-black-tertiary">
-                      {lang.name}
-                    </span>
-                  </div>
-                </>
+                <div
+                  key={lang.name}
+                  onClick={() => setSelected(lang.name)}
+                  className="flex items-center gap-1.5 py-1.75 px-3 hover:bg-gray-100 cursor-pointer"
+                >
+                  <Image
+                    src={lang.flag}
+                    alt={lang.name}
+                    width={20}
+                    height={20}
+                  />
+                  <span className="text-[14px] font-normal text-black-tertiary">
+                    {lang.name}
+                  </span>
+                </div>
               );
             })}
           </div>
